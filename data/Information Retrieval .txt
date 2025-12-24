@@ -1,0 +1,11 @@
+Information Retrieval is the process of finding relevant documents
+from a large collection based on a user query.
+
+Modern information retrieval systems use ranking models instead of
+simple boolean matching. One of the most popular ranking models is BM25.
+
+BM25 considers term frequency, document length, and inverse document
+frequency to score documents.
+
+Search engines such as Google and Bing rely on advanced information
+retrieval techniques to provide accurate results.
